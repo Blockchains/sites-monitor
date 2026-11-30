@@ -95,7 +95,7 @@
   "check": "broken-links",
   "ok": true,
   "skip_issue": false,
-  "detail": "6 links checked, none broken"
+  "detail": "7 links checked, none broken"
  },
  {
   "domain": "partywallsurvey.uk",
@@ -116,7 +116,7 @@
   "check": "broken-links",
   "ok": true,
   "skip_issue": false,
-  "detail": "87 links checked, none broken"
+  "detail": "88 links checked, none broken"
  },
  {
   "domain": "aisales.news",

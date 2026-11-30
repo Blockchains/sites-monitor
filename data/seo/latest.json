@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-29T14:14:38Z",
+ "checked_at": "2026-11-30T16:54:16Z",
  "results": [
   {
    "domain": "grokhack.com",
@@ -194,7 +194,7 @@
     "og_title": true,
     "og_description": true,
     "og_image": true,
-    "og_url_on_domain": false,
+    "og_url_on_domain": true,
     "robots_txt": true,
     "sitemap": true,
     "favicon": true,
@@ -207,13 +207,11 @@
     "canonical": "https://agenticoins.com/",
     "og:title": "AgentiCoins \u2014 the trusted commerce layer for AI agents",
     "og:description": "AgentiCoins is the trusted commerce layer for AI agents. Discover verified services, set policy, route payment intents and keep a receipt for every action.",
-    "og:image": "https://agenti.grok.me/og.jpg",
-    "og:url": ""
+    "og:image": "https://agenticoins.com/og.jpg",
+    "og:url": "https://agenticoins.com/"
    },
-   "failed": [
-    "og_url_on_domain"
-   ],
-   "ok": false
+   "failed": [],
+   "ok": true
   },
   {
    "domain": "land.solar",
@@ -378,7 +376,7 @@
     "og_title": true,
     "og_description": true,
     "og_image": true,
-    "og_url_on_domain": false,
+    "og_url_on_domain": true,
     "robots_txt": true,
     "sitemap": true,
     "favicon": true,
@@ -391,13 +389,11 @@
     "canonical": "https://onetouchswitch.com/",
     "og:title": "Compare Broadband & Full Fibre | One Touch Switch",
     "og:description": "Compare UK broadband and full fibre for your home. Check the contract cost, then decide whether to switch, renew or stay with One Touch Switch.",
-    "og:image": "https://touch.grok.me/og.jpg",
-    "og:url": ""
+    "og:image": "https://onetouchswitch.com/og.jpg",
+    "og:url": "https://onetouchswitch.com/"
    },
-   "failed": [
-    "og_url_on_domain"
-   ],
-   "ok": false
+   "failed": [],
+   "ok": true
   },
   {
    "domain": "halalswitch.com",
@@ -500,7 +496,7 @@
     "og_title": true,
     "og_description": true,
     "og_image": true,
-    "og_url_on_domain": true,
+    "og_url_on_domain": false,
     "robots_txt": true,
     "sitemap": true,
     "favicon": true,
@@ -513,11 +509,13 @@
     "canonical": "https://altvaults.com",
     "og:title": "AltVaults",
     "og:description": "The operating system for alternative capital",
-    "og:image": "https://altvaults.com/og.jpg",
-    "og:url": "https://altvaults.com/"
+    "og:image": "https://vaults.grok.me/og.jpg",
+    "og:url": ""
    },
-   "failed": [],
-   "ok": true
+   "failed": [
+    "og_url_on_domain"
+   ],
+   "ok": false
   },
   {
    "domain": "aisales.news",

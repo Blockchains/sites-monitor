@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-29T14:16:30Z",
+ "checked_at": "2026-11-30T16:56:13Z",
  "results": [
   {
    "domain": "grokhack.com",
@@ -153,8 +153,8 @@
    "domain": "halalswitch.com",
    "locked": false,
    "error": null,
-   "total": 6,
-   "successful": 6,
+   "total": 7,
+   "successful": 7,
    "errors": 0,
    "excludes": 0,
    "timeouts": 0,
@@ -186,8 +186,8 @@
    "domain": "altvaults.com",
    "locked": false,
    "error": null,
-   "total": 87,
-   "successful": 87,
+   "total": 88,
+   "successful": 88,
    "errors": 0,
    "excludes": 0,
    "timeouts": 0,
