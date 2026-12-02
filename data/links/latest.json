@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-30T16:56:13Z",
+ "checked_at": "2026-12-01T23:53:40Z",
  "results": [
   {
    "domain": "grokhack.com",
@@ -109,8 +109,8 @@
    "domain": "rcapad.com",
    "locked": false,
    "error": null,
-   "total": 376,
-   "successful": 376,
+   "total": 268,
+   "successful": 268,
    "errors": 0,
    "excludes": 0,
    "timeouts": 0,
