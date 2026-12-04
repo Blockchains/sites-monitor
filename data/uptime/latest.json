@@ -1,16 +1,16 @@
 {
- "checked_at": "2026-12-03T11:23:07Z",
+ "checked_at": "2026-12-04T07:21:06Z",
  "results": [
   {
    "domain": "grokhack.com",
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 297,
+   "ms": 314,
    "final_url": "https://grokhack.com/",
    "error": null,
    "tls_expires": "2027-02-05T08:01:52Z",
-   "tls_days_left": 63.9,
+   "tls_days_left": 63.0,
    "tls_error": null
   },
   {
@@ -18,11 +18,11 @@
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 377,
+   "ms": 835,
    "final_url": "https://grokskill.com/",
    "error": null,
    "tls_expires": "2027-02-17T19:21:16Z",
-   "tls_days_left": 76.3,
+   "tls_days_left": 75.5,
    "tls_error": null
   },
   {
@@ -30,11 +30,11 @@
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 312,
+   "ms": 1408,
    "final_url": "https://induscript.com/",
    "error": null,
    "tls_expires": "2027-02-19T02:53:31Z",
-   "tls_days_left": 77.6,
+   "tls_days_left": 76.8,
    "tls_error": null
   },
   {
@@ -42,11 +42,11 @@
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 441,
+   "ms": 780,
    "final_url": "https://11plus.college/",
    "error": null,
    "tls_expires": "2027-02-12T21:06:45Z",
-   "tls_days_left": 71.4,
+   "tls_days_left": 70.6,
    "tls_error": null
   },
   {
@@ -54,11 +54,11 @@
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 491,
+   "ms": 492,
    "final_url": "https://hackers.college/",
    "error": null,
    "tls_expires": "2027-02-13T07:29:38Z",
-   "tls_days_left": 71.8,
+   "tls_days_left": 71.0,
    "tls_error": null
   },
   {
@@ -66,11 +66,11 @@
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 326,
+   "ms": 401,
    "final_url": "https://gpu.skin/",
    "error": null,
    "tls_expires": "2027-02-13T23:50:19Z",
-   "tls_days_left": 72.5,
+   "tls_days_left": 71.7,
    "tls_error": null
   },
   {
@@ -78,11 +78,11 @@
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 430,
+   "ms": 707,
    "final_url": "https://agenticoins.com/",
    "error": null,
    "tls_expires": "2027-02-13T03:06:17Z",
-   "tls_days_left": 71.7,
+   "tls_days_left": 70.8,
    "tls_error": null
   },
   {
@@ -90,11 +90,11 @@
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 808,
+   "ms": 433,
    "final_url": "https://land.solar/",
    "error": null,
    "tls_expires": "2027-02-12T14:10:47Z",
-   "tls_days_left": 71.1,
+   "tls_days_left": 70.3,
    "tls_error": null
   },
   {
@@ -102,11 +102,11 @@
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 231,
+   "ms": 175,
    "final_url": "https://blockchainlab.com/",
    "error": null,
    "tls_expires": "2027-03-01T04:02:07Z",
-   "tls_days_left": 87.7,
+   "tls_days_left": 86.9,
    "tls_error": null
   },
   {
@@ -114,11 +114,11 @@
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 241,
+   "ms": 348,
    "final_url": "https://rcapad.com/",
    "error": null,
    "tls_expires": "2027-02-13T01:20:49Z",
-   "tls_days_left": 71.6,
+   "tls_days_left": 70.7,
    "tls_error": null
   },
   {
@@ -126,11 +126,11 @@
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 378,
+   "ms": 222,
    "final_url": "https://halal.coupons/",
    "error": null,
    "tls_expires": "2027-02-12T15:06:59Z",
-   "tls_days_left": 71.2,
+   "tls_days_left": 70.3,
    "tls_error": null
   },
   {
@@ -138,11 +138,11 @@
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 283,
+   "ms": 875,
    "final_url": "https://regulationcryptoasset.com/",
    "error": null,
    "tls_expires": "2027-02-12T14:18:44Z",
-   "tls_days_left": 71.1,
+   "tls_days_left": 70.3,
    "tls_error": null
   },
   {
@@ -150,11 +150,11 @@
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 146,
+   "ms": 196,
    "final_url": "https://onetouchswitch.com/",
    "error": null,
    "tls_expires": "2027-02-12T11:50:41Z",
-   "tls_days_left": 71.0,
+   "tls_days_left": 70.2,
    "tls_error": null
   },
   {
@@ -162,11 +162,11 @@
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 123,
+   "ms": 227,
    "final_url": "https://halalswitch.com/",
    "error": null,
    "tls_expires": "2027-02-14T16:26:08Z",
-   "tls_days_left": 73.2,
+   "tls_days_left": 72.4,
    "tls_error": null
   },
   {
@@ -174,11 +174,11 @@
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 308,
+   "ms": 232,
    "final_url": "https://partywallsurvey.uk/",
    "error": null,
    "tls_expires": "2027-02-27T01:55:01Z",
-   "tls_days_left": 85.6,
+   "tls_days_left": 84.8,
    "tls_error": null
   },
   {
@@ -186,11 +186,11 @@
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 161,
+   "ms": 230,
    "final_url": "https://equityperpetual.com/",
    "error": null,
    "tls_expires": "2027-02-27T00:21:46Z",
-   "tls_days_left": 85.5,
+   "tls_days_left": 84.7,
    "tls_error": null
   },
   {
@@ -198,11 +198,11 @@
    "locked": false,
    "up": true,
    "status": 200,
-   "ms": 937,
+   "ms": 928,
    "final_url": "https://altvaults.com/",
    "error": null,
    "tls_expires": "2027-02-27T18:09:15Z",
-   "tls_days_left": 86.3,
+   "tls_days_left": 85.5,
    "tls_error": null
   },
   {
@@ -210,11 +210,11 @@
    "locked": true,
    "up": true,
    "status": 200,
-   "ms": 281,
+   "ms": 517,
    "final_url": "https://aisales.news/",
    "error": null,
    "tls_expires": "2027-02-13T01:20:27Z",
-   "tls_days_left": 71.6,
+   "tls_days_left": 70.7,
    "tls_error": null
   }
  ]
