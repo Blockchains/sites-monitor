@@ -3,216 +3,216 @@
   "domain": "grokhack.com",
   "check": "uptime",
   "ok": true,
-  "detail": "HTTP 200 in 168 ms"
+  "detail": "HTTP 200 in 217 ms"
  },
  {
   "domain": "grokhack.com",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-05T08:01:52Z (60.5 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-05T08:01:52Z (60.3 days left; threshold 14)"
  },
  {
   "domain": "grokskill.com",
   "check": "uptime",
   "ok": true,
-  "detail": "HTTP 200 in 761 ms"
+  "detail": "HTTP 200 in 414 ms"
  },
  {
   "domain": "grokskill.com",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-17T19:21:16Z (73.0 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-17T19:21:16Z (72.8 days left; threshold 14)"
  },
  {
   "domain": "induscript.com",
   "check": "uptime",
   "ok": true,
-  "detail": "HTTP 200 in 278 ms"
+  "detail": "HTTP 200 in 238 ms"
  },
  {
   "domain": "induscript.com",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-19T02:53:31Z (74.3 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-19T02:53:31Z (74.1 days left; threshold 14)"
  },
  {
   "domain": "11plus.college",
   "check": "uptime",
   "ok": true,
-  "detail": "HTTP 200 in 307 ms"
+  "detail": "HTTP 200 in 460 ms"
  },
  {
   "domain": "11plus.college",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-12T21:06:45Z (68.1 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-12T21:06:45Z (67.8 days left; threshold 14)"
  },
  {
   "domain": "hackers.college",
   "check": "uptime",
   "ok": true,
-  "detail": "HTTP 200 in 189 ms"
+  "detail": "HTTP 200 in 269 ms"
  },
  {
   "domain": "hackers.college",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-13T07:29:38Z (68.5 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-13T07:29:38Z (68.3 days left; threshold 14)"
  },
  {
   "domain": "gpu.skin",
   "check": "uptime",
   "ok": true,
-  "detail": "HTTP 200 in 157 ms"
+  "detail": "HTTP 200 in 339 ms"
  },
  {
   "domain": "gpu.skin",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-13T23:50:19Z (69.2 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-13T23:50:19Z (69.0 days left; threshold 14)"
  },
  {
   "domain": "agenticoins.com",
   "check": "uptime",
   "ok": true,
-  "detail": "HTTP 200 in 159 ms"
+  "detail": "HTTP 200 in 332 ms"
  },
  {
   "domain": "agenticoins.com",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-13T03:06:17Z (68.3 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-13T03:06:17Z (68.1 days left; threshold 14)"
  },
  {
   "domain": "land.solar",
   "check": "uptime",
   "ok": true,
-  "detail": "HTTP 200 in 473 ms"
+  "detail": "HTTP 200 in 448 ms"
  },
  {
   "domain": "land.solar",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-12T14:10:47Z (67.8 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-12T14:10:47Z (67.6 days left; threshold 14)"
  },
  {
   "domain": "blockchainlab.com",
+  "check": "uptime",
+  "ok": true,
+  "detail": "HTTP 200 in 162 ms"
+ },
+ {
+  "domain": "blockchainlab.com",
+  "check": "tls",
+  "ok": true,
+  "detail": "Certificate expires 2027-03-01T04:02:07Z (84.1 days left; threshold 14)"
+ },
+ {
+  "domain": "rcapad.com",
   "check": "uptime",
   "ok": true,
   "detail": "HTTP 200 in 225 ms"
  },
  {
-  "domain": "blockchainlab.com",
-  "check": "tls",
-  "ok": true,
-  "detail": "Certificate expires 2027-03-01T04:02:07Z (84.4 days left; threshold 14)"
- },
- {
-  "domain": "rcapad.com",
-  "check": "uptime",
-  "ok": true,
-  "detail": "HTTP 200 in 242 ms"
- },
- {
   "domain": "rcapad.com",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-13T01:20:49Z (68.3 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-13T01:20:49Z (68.0 days left; threshold 14)"
  },
  {
   "domain": "halal.coupons",
   "check": "uptime",
   "ok": true,
-  "detail": "HTTP 200 in 170 ms"
+  "detail": "HTTP 200 in 396 ms"
  },
  {
   "domain": "halal.coupons",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-12T15:06:59Z (67.8 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-12T15:06:59Z (67.6 days left; threshold 14)"
  },
  {
   "domain": "regulationcryptoasset.com",
   "check": "uptime",
   "ok": true,
-  "detail": "HTTP 200 in 124 ms"
+  "detail": "HTTP 200 in 287 ms"
  },
  {
   "domain": "regulationcryptoasset.com",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-12T14:18:44Z (67.8 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-12T14:18:44Z (67.6 days left; threshold 14)"
  },
  {
   "domain": "onetouchswitch.com",
   "check": "uptime",
   "ok": true,
-  "detail": "HTTP 200 in 95 ms"
+  "detail": "HTTP 200 in 163 ms"
  },
  {
   "domain": "onetouchswitch.com",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-12T11:50:41Z (67.7 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-12T11:50:41Z (67.5 days left; threshold 14)"
  },
  {
   "domain": "halalswitch.com",
   "check": "uptime",
   "ok": true,
-  "detail": "HTTP 200 in 93 ms"
+  "detail": "HTTP 200 in 220 ms"
  },
  {
   "domain": "halalswitch.com",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-14T16:26:08Z (69.9 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-14T16:26:08Z (69.7 days left; threshold 14)"
  },
  {
   "domain": "partywallsurvey.uk",
   "check": "uptime",
   "ok": true,
-  "detail": "HTTP 200 in 493 ms"
+  "detail": "HTTP 200 in 358 ms"
  },
  {
   "domain": "partywallsurvey.uk",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-27T01:55:01Z (82.3 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-27T01:55:01Z (82.0 days left; threshold 14)"
  },
  {
   "domain": "equityperpetual.com",
   "check": "uptime",
   "ok": true,
-  "detail": "HTTP 200 in 132 ms"
+  "detail": "HTTP 200 in 150 ms"
  },
  {
   "domain": "equityperpetual.com",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-27T00:21:46Z (82.2 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-27T00:21:46Z (82.0 days left; threshold 14)"
  },
  {
   "domain": "altvaults.com",
   "check": "uptime",
   "ok": true,
-  "detail": "HTTP 200 in 917 ms"
+  "detail": "HTTP 200 in 877 ms"
  },
  {
   "domain": "altvaults.com",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-27T18:09:15Z (83.0 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-27T18:09:15Z (82.7 days left; threshold 14)"
  },
  {
   "domain": "aisales.news",
   "check": "uptime",
   "ok": true,
-  "detail": "HTTP 200 in 184 ms"
+  "detail": "HTTP 200 in 763 ms"
  },
  {
   "domain": "aisales.news",
   "check": "tls",
   "ok": true,
-  "detail": "Certificate expires 2027-02-13T01:20:27Z (68.3 days left; threshold 14)"
+  "detail": "Certificate expires 2027-02-13T01:20:27Z (68.0 days left; threshold 14)"
  }
 ]
