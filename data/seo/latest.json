@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-06T14:24:32Z",
+ "checked_at": "2026-12-07T16:58:46Z",
  "results": [
   {
    "domain": "grokhack.com",
@@ -224,7 +224,7 @@
     "og_title": true,
     "og_description": true,
     "og_image": true,
-    "og_url_on_domain": true,
+    "og_url_on_domain": false,
     "robots_txt": true,
     "sitemap": true,
     "favicon": true,
@@ -237,11 +237,13 @@
     "canonical": "https://land.solar/",
     "og:title": "Land.solar \u2014 OS for Solar & BESS Land (UK)",
     "og:description": "AI-native OS for finding, proving, financing and transacting UK land for solar, battery storage and grid-connected energy.",
-    "og:image": "https://land.solar/og.jpg",
-    "og:url": "https://land.solar/"
+    "og:image": "https://pv.grok.me/og.jpg",
+    "og:url": ""
    },
-   "failed": [],
-   "ok": true
+   "failed": [
+    "og_url_on_domain"
+   ],
+   "ok": false
   },
   {
    "domain": "blockchainlab.com",
