@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T16:54:24Z",
+ "checked_at": "2026-12-09T19:08:31Z",
  "threshold": 50,
  "results": [
   {
@@ -7,16 +7,16 @@
    "locked": false,
    "error": null,
    "scores": {
-    "performance": 72,
+    "performance": 71,
     "accessibility": 100,
     "best-practices": 100,
     "seo": 100
    },
    "metrics": {
     "LCP": "3.4\u00a0s",
-    "CLS": "0.024",
-    "TBT": "480\u00a0ms",
-    "FCP": "3.4\u00a0s"
+    "CLS": "0.023",
+    "TBT": "530\u00a0ms",
+    "FCP": "3.2\u00a0s"
    },
    "form_factor": "mobile",
    "runs": 1
@@ -26,16 +26,16 @@
    "locked": false,
    "error": null,
    "scores": {
-    "performance": 78,
+    "performance": 75,
     "accessibility": 97,
     "best-practices": 100,
     "seo": 100
    },
    "metrics": {
-    "LCP": "4.3\u00a0s",
+    "LCP": "4.4\u00a0s",
     "CLS": "0",
-    "TBT": "40\u00a0ms",
-    "FCP": "3.4\u00a0s"
+    "TBT": "0\u00a0ms",
+    "FCP": "4.1\u00a0s"
    },
    "form_factor": "mobile",
    "runs": 1
@@ -51,7 +51,7 @@
     "seo": 100
    },
    "metrics": {
-    "LCP": "3.7\u00a0s",
+    "LCP": "3.6\u00a0s",
     "CLS": "0",
     "TBT": "0\u00a0ms",
     "FCP": "3.5\u00a0s"
@@ -64,16 +64,16 @@
    "locked": false,
    "error": null,
    "scores": {
-    "performance": 81,
+    "performance": 83,
     "accessibility": 100,
     "best-practices": 100,
     "seo": 100
    },
    "metrics": {
-    "LCP": "3.7\u00a0s",
+    "LCP": "3.6\u00a0s",
     "CLS": "0",
-    "TBT": "90\u00a0ms",
-    "FCP": "3.5\u00a0s"
+    "TBT": "40\u00a0ms",
+    "FCP": "3.4\u00a0s"
    },
    "form_factor": "mobile",
    "runs": 1
@@ -102,16 +102,16 @@
    "locked": false,
    "error": null,
    "scores": {
-    "performance": 82,
+    "performance": 79,
     "accessibility": 95,
     "best-practices": 100,
     "seo": 100
    },
    "metrics": {
-    "LCP": "3.7\u00a0s",
-    "CLS": "0",
-    "TBT": "10\u00a0ms",
-    "FCP": "3.5\u00a0s"
+    "LCP": "3.4\u00a0s",
+    "CLS": "0.145",
+    "TBT": "0\u00a0ms",
+    "FCP": "3.4\u00a0s"
    },
    "form_factor": "mobile",
    "runs": 1
@@ -121,16 +121,16 @@
    "locked": false,
    "error": null,
    "scores": {
-    "performance": 92,
+    "performance": 89,
     "accessibility": 92,
     "best-practices": 100,
     "seo": 100
    },
    "metrics": {
-    "LCP": "2.8\u00a0s",
+    "LCP": "3.0\u00a0s",
     "CLS": "0",
-    "TBT": "30\u00a0ms",
-    "FCP": "2.6\u00a0s"
+    "TBT": "0\u00a0ms",
+    "FCP": "3.0\u00a0s"
    },
    "form_factor": "mobile",
    "runs": 1
@@ -140,16 +140,16 @@
    "locked": false,
    "error": null,
    "scores": {
-    "performance": 95,
+    "performance": 79,
     "accessibility": 96,
     "best-practices": 96,
     "seo": 100
    },
    "metrics": {
-    "LCP": "2.4\u00a0s",
+    "LCP": "4.0\u00a0s",
     "CLS": "0",
     "TBT": "0\u00a0ms",
-    "FCP": "2.4\u00a0s"
+    "FCP": "3.7\u00a0s"
    },
    "form_factor": "mobile",
    "runs": 1
@@ -159,16 +159,16 @@
    "locked": false,
    "error": null,
    "scores": {
-    "performance": 59,
+    "performance": 60,
     "accessibility": 95,
     "best-practices": 100,
     "seo": 100
    },
    "metrics": {
-    "LCP": "8.5\u00a0s",
-    "CLS": "0",
+    "LCP": "6.9\u00a0s",
+    "CLS": "0.013",
     "TBT": "0\u00a0ms",
-    "FCP": "6.9\u00a0s"
+    "FCP": "6.8\u00a0s"
    },
    "form_factor": "mobile",
    "runs": 1
@@ -178,16 +178,16 @@
    "locked": false,
    "error": null,
    "scores": {
-    "performance": 66,
+    "performance": 65,
     "accessibility": 100,
     "best-practices": 100,
     "seo": 100
    },
    "metrics": {
-    "LCP": "5.6\u00a0s",
-    "CLS": "0",
+    "LCP": "5.7\u00a0s",
+    "CLS": "0.005",
     "TBT": "0\u00a0ms",
-    "FCP": "5.4\u00a0s"
+    "FCP": "5.5\u00a0s"
    },
    "form_factor": "mobile",
    "runs": 1
@@ -197,15 +197,15 @@
    "locked": false,
    "error": null,
    "scores": {
-    "performance": 64,
+    "performance": 67,
     "accessibility": 96,
     "best-practices": 100,
     "seo": 100
    },
    "metrics": {
-    "LCP": "7.5\u00a0s",
-    "CLS": "0",
-    "TBT": "70\u00a0ms",
+    "LCP": "6.0\u00a0s",
+    "CLS": "0.017",
+    "TBT": "20\u00a0ms",
     "FCP": "4.6\u00a0s"
    },
    "form_factor": "mobile",
@@ -216,16 +216,16 @@
    "locked": false,
    "error": null,
    "scores": {
-    "performance": 77,
+    "performance": 67,
     "accessibility": 92,
     "best-practices": 100,
     "seo": 100
    },
    "metrics": {
-    "LCP": "4.6\u00a0s",
-    "CLS": "0.005",
-    "TBT": "30\u00a0ms",
-    "FCP": "3.4\u00a0s"
+    "LCP": "4.7\u00a0s",
+    "CLS": "0.225",
+    "TBT": "0\u00a0ms",
+    "FCP": "2.8\u00a0s"
    },
    "form_factor": "mobile",
    "runs": 1
@@ -235,16 +235,16 @@
    "locked": false,
    "error": null,
    "scores": {
-    "performance": 69,
+    "performance": 71,
     "accessibility": 96,
     "best-practices": 100,
     "seo": 100
    },
    "metrics": {
-    "LCP": "5.1\u00a0s",
+    "LCP": "4.7\u00a0s",
     "CLS": "0",
     "TBT": "0\u00a0ms",
-    "FCP": "4.9\u00a0s"
+    "FCP": "4.7\u00a0s"
    },
    "form_factor": "mobile",
    "runs": 1
@@ -254,16 +254,16 @@
    "locked": false,
    "error": null,
    "scores": {
-    "performance": 74,
+    "performance": 77,
     "accessibility": 96,
     "best-practices": 96,
     "seo": 100
    },
    "metrics": {
-    "LCP": "5.6\u00a0s",
+    "LCP": "5.5\u00a0s",
     "CLS": "0",
-    "TBT": "120\u00a0ms",
-    "FCP": "1.7\u00a0s"
+    "TBT": "60\u00a0ms",
+    "FCP": "1.6\u00a0s"
    },
    "form_factor": "mobile",
    "runs": 1
@@ -279,10 +279,10 @@
     "seo": 92
    },
    "metrics": {
-    "LCP": "3.6\u00a0s",
+    "LCP": "3.5\u00a0s",
     "CLS": "0.025",
     "TBT": "0\u00a0ms",
-    "FCP": "3.6\u00a0s"
+    "FCP": "3.4\u00a0s"
    },
    "form_factor": "mobile",
    "runs": 1
@@ -292,16 +292,16 @@
    "locked": false,
    "error": null,
    "scores": {
-    "performance": 85,
+    "performance": 87,
     "accessibility": 100,
     "best-practices": 100,
     "seo": 100
    },
    "metrics": {
-    "LCP": "3.4\u00a0s",
-    "CLS": "0.029",
-    "TBT": "0\u00a0ms",
-    "FCP": "3.4\u00a0s"
+    "LCP": "3.1\u00a0s",
+    "CLS": "0.031",
+    "TBT": "10\u00a0ms",
+    "FCP": "3.1\u00a0s"
    },
    "form_factor": "mobile",
    "runs": 1
@@ -311,16 +311,16 @@
    "locked": false,
    "error": null,
    "scores": {
-    "performance": 85,
+    "performance": 89,
     "accessibility": 100,
     "best-practices": 100,
     "seo": 100
    },
    "metrics": {
-    "LCP": "3.4\u00a0s",
+    "LCP": "3.1\u00a0s",
     "CLS": "0",
     "TBT": "0\u00a0ms",
-    "FCP": "3.2\u00a0s"
+    "FCP": "2.8\u00a0s"
    },
    "form_factor": "mobile",
    "runs": 1
@@ -330,7 +330,7 @@
    "locked": true,
    "error": null,
    "scores": {
-    "performance": 97,
+    "performance": 96,
     "accessibility": 100,
     "best-practices": 100,
     "seo": 100
