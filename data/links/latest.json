@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-09T18:58:53Z",
+ "checked_at": "2026-12-10T20:54:14Z",
  "results": [
   {
    "domain": "grokhack.com",
@@ -27,8 +27,8 @@
    "domain": "induscript.com",
    "locked": false,
    "error": null,
-   "total": 697,
-   "successful": 696,
+   "total": 698,
+   "successful": 697,
    "errors": 1,
    "excludes": 0,
    "timeouts": 0,
@@ -164,8 +164,8 @@
    "domain": "partywallsurvey.uk",
    "locked": false,
    "error": null,
-   "total": 84,
-   "successful": 84,
+   "total": 85,
+   "successful": 85,
    "errors": 0,
    "excludes": 0,
    "timeouts": 0,
@@ -193,15 +193,19 @@
    "timeouts": 0,
    "broken": [
     {
-     "url": "https://altvaults.com/defi/vaults",
-     "status": "Rejected status code: 500 Internal Server Error"
+     "url": "https://altvaults.com/registry/d-1-0xfc8c624b6080a0a780583799f2a862de936f6e22",
+     "status": "Rejected status code: 404 Not Found"
     },
     {
      "url": "https://altvaults.com/defi/vaults",
      "status": "Rejected status code: 500 Internal Server Error"
     },
     {
-     "url": "https://altvaults.com/registry/d-1-0xbeef047a543e45807105e51a8bbefcc5950fcfba",
+     "url": "https://altvaults.com/registry/d-8453-0xbeeff2490feffa212fac2f6553682c219e6a8845",
+     "status": "Rejected status code: 404 Not Found"
+    },
+    {
+     "url": "https://altvaults.com/registry/d-1-0x55555815a5595991c3a0ff119b59aef6c8b55555",
      "status": "Rejected status code: 404 Not Found"
     },
     {
@@ -209,7 +213,11 @@
      "status": "Rejected status code: 404 Not Found"
     },
     {
-     "url": "https://altvaults.com/registry/d-8453-0xbeeff2490feffa212fac2f6553682c219e6a8845",
+     "url": "https://altvaults.com/defi/vaults",
+     "status": "Rejected status code: 500 Internal Server Error"
+    },
+    {
+     "url": "https://altvaults.com/registry/d-1-0x94643e86aa5e38ddac6c7791c1297f4e40cd96c1",
      "status": "Rejected status code: 404 Not Found"
     },
     {
@@ -221,19 +229,11 @@
      "status": "Rejected status code: 500 Internal Server Error"
     },
     {
-     "url": "https://altvaults.com/registry/d-1-0x55555815a5595991c3a0ff119b59aef6c8b55555",
-     "status": "Rejected status code: 404 Not Found"
-    },
-    {
-     "url": "https://altvaults.com/registry/d-1-0x94643e86aa5e38ddac6c7791c1297f4e40cd96c1",
-     "status": "Rejected status code: 404 Not Found"
-    },
-    {
      "url": "https://altvaults.com/registry/d-8453-0xee8f4ec5672f09119b96ab6fb59c27e1b7e44b61",
      "status": "Rejected status code: 404 Not Found"
     },
     {
-     "url": "https://altvaults.com/registry/d-1-0xfc8c624b6080a0a780583799f2a862de936f6e22",
+     "url": "https://altvaults.com/registry/d-1-0xbeef047a543e45807105e51a8bbefcc5950fcfba",
      "status": "Rejected status code: 404 Not Found"
     }
    ]

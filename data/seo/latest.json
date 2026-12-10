@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-09T18:57:07Z",
+ "checked_at": "2026-12-10T20:52:24Z",
  "results": [
   {
    "domain": "grokhack.com",
@@ -44,7 +44,7 @@
     "og_title": true,
     "og_description": true,
     "og_image": true,
-    "og_url_on_domain": true,
+    "og_url_on_domain": false,
     "robots_txt": true,
     "sitemap": true,
     "favicon": true,
@@ -57,11 +57,13 @@
     "canonical": "https://grokskill.com/",
     "og:title": "GrokSkill \u2014 The live directory of Grok skills",
     "og:description": "Fifty Grok skills you can run in the browser or install. Each one is a method, a deliverable, and a SKILL.md file. No sign-in.",
-    "og:image": "https://grokskill.com/og.jpg",
-    "og:url": "https://grokskill.com/"
+    "og:image": "https://intelligent.grok.me/og.jpg",
+    "og:url": ""
    },
-   "failed": [],
-   "ok": true
+   "failed": [
+    "og_url_on_domain"
+   ],
+   "ok": false
   },
   {
    "domain": "induscript.com",
@@ -194,7 +196,7 @@
     "og_title": true,
     "og_description": true,
     "og_image": true,
-    "og_url_on_domain": true,
+    "og_url_on_domain": false,
     "robots_txt": true,
     "sitemap": true,
     "favicon": true,
@@ -207,11 +209,13 @@
     "canonical": "https://agenticoins.com/",
     "og:title": "AgentiCoins \u2014 the trusted commerce layer for AI agents",
     "og:description": "AgentiCoins is the trusted commerce layer for AI agents. Discover verified services, set policy, route payment intents and keep a receipt for every action.",
-    "og:image": "https://agenticoins.com/og.jpg",
-    "og:url": "https://agenticoins.com/"
+    "og:image": "https://agenti.grok.me/og.jpg",
+    "og:url": ""
    },
-   "failed": [],
-   "ok": true
+   "failed": [
+    "og_url_on_domain"
+   ],
+   "ok": false
   },
   {
    "domain": "land.solar",
@@ -442,7 +446,7 @@
     "og_title": true,
     "og_description": true,
     "og_image": true,
-    "og_url_on_domain": true,
+    "og_url_on_domain": false,
     "robots_txt": true,
     "sitemap": true,
     "favicon": true,
@@ -455,11 +459,13 @@
     "canonical": "https://partywallsurvey.uk/",
     "og:title": "PartyWallSurvey.uk",
     "og:description": "Clear next steps for Party Wall Notices, surveyors and Awards in London and the Home Counties. Human professional review. England and Wales only.",
-    "og:image": "https://partywallsurvey.uk/og.jpg",
-    "og:url": "https://partywallsurvey.uk/"
+    "og:image": "https://partywall.grok.me/og.jpg",
+    "og:url": ""
    },
-   "failed": [],
-   "ok": true
+   "failed": [
+    "og_url_on_domain"
+   ],
+   "ok": false
   },
   {
    "domain": "equityperpetual.com",
@@ -472,7 +478,7 @@
     "og_title": true,
     "og_description": true,
     "og_image": true,
-    "og_url_on_domain": true,
+    "og_url_on_domain": false,
     "robots_txt": true,
     "sitemap": true,
     "favicon": true,
@@ -485,11 +491,13 @@
     "canonical": "https://equityperpetual.com/",
     "og:title": "EPIC \u00b7 Equity Perpetuals Intelligence",
     "og:description": "The independent intelligence layer for equity perpetual markets. Funding, basis, reference quality, contract terms and venue disclosures.",
-    "og:image": "https://equityperpetual.com/og.jpg",
-    "og:url": "https://equityperpetual.com/"
+    "og:image": "https://xenon-lion-clover-horizon.grok.me/og.jpg",
+    "og:url": ""
    },
-   "failed": [],
-   "ok": true
+   "failed": [
+    "og_url_on_domain"
+   ],
+   "ok": false
   },
   {
    "domain": "altvaults.com",

@@ -18,7 +18,7 @@
   "check": "broken-links",
   "ok": false,
   "skip_issue": false,
-  "detail": "1 broken of 697: https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;600;650&family=IBM+Plex+Mono:wght@400;500&display=swap (Rejected status code: 400 Bad Request)"
+  "detail": "1 broken of 698: https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;600;650&family=IBM+Plex+Mono:wght@400;500&display=swap (Rejected status code: 400 Bad Request)"
  },
  {
   "domain": "11plus.college",
@@ -102,7 +102,7 @@
   "check": "broken-links",
   "ok": true,
   "skip_issue": false,
-  "detail": "84 links checked, none broken"
+  "detail": "85 links checked, none broken"
  },
  {
   "domain": "equityperpetual.com",
@@ -116,7 +116,7 @@
   "check": "broken-links",
   "ok": false,
   "skip_issue": false,
-  "detail": "11 broken of 88: https://altvaults.com/defi/vaults (Rejected status code: 500 Internal Server Error); https://altvaults.com/defi/vaults (Rejected status code: 500 Internal Server Error); https://altvaults.com/registry/d-1-0xbeef047a543e45807105e51a8bbefcc5950fcfba (Rejected status code: 404 Not Found); https://altvaults.com/registry/d-4663-0xbeeff033f34c046626b8d0a041844c5d1a5409dd (Rejected status code: 404 Not Found); https://altvaults.com/registry/d-8453-0xbeeff2490feffa212fac2f6553682c219e6a8845 (Rejected status code: 404 Not Found); https://altvaults.com/registry/d-8453-0xbeef010f9cb27031ad51e3333f9af9c6b1228183 (Rejected status code: 404 Not Found); https://altvaults.com/defi/vaults (Rejected status code: 500 Internal Server Error); https://altvaults.com/registry/d-1-0x55555815a5595991c3a0ff119b59aef6c8b55555 (Rejected status code: 404 Not Found); https://altvaults.com/registry/d-1-0x94643e86aa5e38ddac6c7791c1297f4e40cd96c1 (Rejected status code: 404 Not Found); https://altvaults.com/registry/d-8453-0xee8f4ec5672f09119b96ab6fb59c27e1b7e44b61 (Rejected status code: 404 Not Found)"
+  "detail": "11 broken of 88: https://altvaults.com/registry/d-1-0xfc8c624b6080a0a780583799f2a862de936f6e22 (Rejected status code: 404 Not Found); https://altvaults.com/defi/vaults (Rejected status code: 500 Internal Server Error); https://altvaults.com/registry/d-8453-0xbeeff2490feffa212fac2f6553682c219e6a8845 (Rejected status code: 404 Not Found); https://altvaults.com/registry/d-1-0x55555815a5595991c3a0ff119b59aef6c8b55555 (Rejected status code: 404 Not Found); https://altvaults.com/registry/d-4663-0xbeeff033f34c046626b8d0a041844c5d1a5409dd (Rejected status code: 404 Not Found); https://altvaults.com/defi/vaults (Rejected status code: 500 Internal Server Error); https://altvaults.com/registry/d-1-0x94643e86aa5e38ddac6c7791c1297f4e40cd96c1 (Rejected status code: 404 Not Found); https://altvaults.com/registry/d-8453-0xbeef010f9cb27031ad51e3333f9af9c6b1228183 (Rejected status code: 404 Not Found); https://altvaults.com/defi/vaults (Rejected status code: 500 Internal Server Error); https://altvaults.com/registry/d-8453-0xee8f4ec5672f09119b96ab6fb59c27e1b7e44b61 (Rejected status code: 404 Not Found)"
  },
  {
   "domain": "aisales.news",

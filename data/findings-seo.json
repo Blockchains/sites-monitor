@@ -9,9 +9,9 @@
  {
   "domain": "grokskill.com",
   "check": "seo",
-  "ok": true,
+  "ok": false,
   "skip_issue": false,
-  "detail": "All SEO basics present"
+  "detail": "HTTP 200; failing: og_url_on_domain"
  },
  {
   "domain": "induscript.com",
@@ -44,9 +44,9 @@
  {
   "domain": "agenticoins.com",
   "check": "seo",
-  "ok": true,
+  "ok": false,
   "skip_issue": false,
-  "detail": "All SEO basics present"
+  "detail": "HTTP 200; failing: og_url_on_domain"
  },
  {
   "domain": "land.solar",
@@ -100,16 +100,16 @@
  {
   "domain": "partywallsurvey.uk",
   "check": "seo",
-  "ok": true,
+  "ok": false,
   "skip_issue": false,
-  "detail": "All SEO basics present"
+  "detail": "HTTP 200; failing: og_url_on_domain"
  },
  {
   "domain": "equityperpetual.com",
   "check": "seo",
-  "ok": true,
+  "ok": false,
   "skip_issue": false,
-  "detail": "All SEO basics present"
+  "detail": "HTTP 200; failing: og_url_on_domain"
  },
  {
   "domain": "altvaults.com",
